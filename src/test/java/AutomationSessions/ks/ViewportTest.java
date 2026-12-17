@@ -9,7 +9,7 @@ public class ViewportTest {
     public void viewportTest() throws InterruptedException {
         try(Playwright playwright = Playwright.create()){
             Browser browser = playwright.chromium().launch(new BrowserType.LaunchOptions());
-            BrowserContext context = browser.newContext(new Browser.NewContextOptions().setViewportSize(1600,1200));
+            BrowserContext context = browser.newContext(new Browser.NewContextOptions().setViewportSize(1600,1024));
             Page page = context.newPage();
             page.navigate("https://www.google.com/");
 
